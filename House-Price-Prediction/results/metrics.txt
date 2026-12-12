@@ -1,0 +1,6 @@
+Model: Random Forest Regressor
+Number of Estimators: 300
+Train-Test Split: 80/20
+
+R² Score: 0.8143
+MAE: 1.45 Billion
