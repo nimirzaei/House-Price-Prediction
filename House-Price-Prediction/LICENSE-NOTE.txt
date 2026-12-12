@@ -1,0 +1,1 @@
+Before publishing the dataset, identify its original source and review its license/terms. This repository template does not include housePrice.csv. Add the source URL and attribution to README.md. Do not redistribute the dataset unless permitted.
